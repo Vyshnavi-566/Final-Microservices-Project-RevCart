@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="BookingServiceTestSuite">
+    <test name="BookingServiceTests">
+        <classes>
+            <class name="com.revtickets.booking.service.BookingServiceTest"/>
+            <class name="com.revtickets.booking.service.SeatServiceTest"/>
+            <class name="com.revtickets.booking.controller.BookingControllerTest"/>
+            <class name="com.revtickets.booking.controller.SeatControllerTest"/>
+        </classes>
+    </test>
+</suite>

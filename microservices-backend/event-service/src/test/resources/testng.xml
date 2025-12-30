@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="EventServiceTestSuite">
+    <test name="EventServiceTests">
+        <classes>
+            <class name="com.revtickets.event.service.EventServiceTest"/>
+        </classes>
+    </test>
+</suite>

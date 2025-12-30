@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="UserServiceTestSuite">
+    <test name="UserServiceTests">
+        <classes>
+            <class name="com.revtickets.user.service.UserServiceTest"/>
+            <class name="com.revtickets.user.controller.UserControllerTest"/>
+        </classes>
+    </test>
+</suite>
